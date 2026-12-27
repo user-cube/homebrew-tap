@@ -5,15 +5,15 @@
 class Seatrials < Formula
   desc "Hands-on practice for the Kubernetes exams on local virtual machines"
   homepage "https://github.com/user-cube/seatrials-lab"
-  version "1.28.0"
+  version "1.29.0"
   license "MIT"
 
   depends_on "lima"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/user-cube/seatrials-lab/releases/download/v1.28.0/seatrials_1.28.0_darwin_amd64.tar.gz"
-      sha256 "3a07fbff73eb49976f61126e01ab3752d8a5c0cf352aa66689535c7afea6d7c7"
+      url "https://github.com/user-cube/seatrials-lab/releases/download/v1.29.0/seatrials_1.29.0_darwin_amd64.tar.gz"
+      sha256 "4a75bee6d44f2e1f3bbc8243c5f9bb3f867f98bf4140eb70adb7e506fab6837a"
 
       define_method(:install) do
         bin.install "seatrials"
@@ -21,8 +21,8 @@ class Seatrials < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/user-cube/seatrials-lab/releases/download/v1.28.0/seatrials_1.28.0_darwin_arm64.tar.gz"
-      sha256 "ff4039e11da027506531f8194135d9d11a701944de0c32e6babed38f7c1728a1"
+      url "https://github.com/user-cube/seatrials-lab/releases/download/v1.29.0/seatrials_1.29.0_darwin_arm64.tar.gz"
+      sha256 "0dc3b3f7498df95c14b0130307334d68a806b198ce5f68e71c5c86dfe0fa0469"
 
       define_method(:install) do
         bin.install "seatrials"
@@ -33,16 +33,16 @@ class Seatrials < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/user-cube/seatrials-lab/releases/download/v1.28.0/seatrials_1.28.0_linux_amd64.tar.gz"
-      sha256 "f0aee542fddd9554d3bc7a3fb59cfca62b83014a4ebf22280fceca45aba9e8c1"
+      url "https://github.com/user-cube/seatrials-lab/releases/download/v1.29.0/seatrials_1.29.0_linux_amd64.tar.gz"
+      sha256 "2ebf38fb9400867281ccf4ed0c9d0a32440b2b5705bdd9f1a29fbefa946b7f3b"
       define_method(:install) do
         bin.install "seatrials"
         generate_completions_from_executable(bin/"seatrials", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/user-cube/seatrials-lab/releases/download/v1.28.0/seatrials_1.28.0_linux_arm64.tar.gz"
-      sha256 "92044d6737cb0d81b973e2b74b5aa742d26519c033b593ee957b6f7c35d930ef"
+      url "https://github.com/user-cube/seatrials-lab/releases/download/v1.29.0/seatrials_1.29.0_linux_arm64.tar.gz"
+      sha256 "e5d75da35832dc65ff4d3491bb6c307dab0237c426d34b323270bae84869f35b"
       define_method(:install) do
         bin.install "seatrials"
         generate_completions_from_executable(bin/"seatrials", "completion")
